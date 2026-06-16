@@ -1,0 +1,60 @@
+/* variables.css — Carteira+ design tokens */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  /* ── Paleta ────────────────────────────────────────────── */
+  --bg:          #0D0D0D;
+  --surface:     #141414;
+  --surface-2:   #1C1C1C;
+  --border:      #FFFFFF;
+  --border-dim:  #333333;
+
+  --lime:        #C8FF00;   /* acento principal — receitas, positivo */
+  --pink:        #FF3CAC;   /* gastos, alertas, negativo */
+  --cyan:        #00E5FF;   /* investimentos */
+  --amber:       #FFB800;   /* metas, avisos */
+
+  --text:        #F5F5F5;
+  --text-muted:  #888888;
+  --text-dim:    #444444;
+
+  /* ── Sombra brutal ─────────────────────────────────────── */
+  --shadow:      4px 4px 0px var(--border);
+  --shadow-lime: 4px 4px 0px var(--lime);
+  --shadow-pink: 4px 4px 0px var(--pink);
+  --shadow-cyan: 4px 4px 0px var(--cyan);
+  --shadow-sm:   2px 2px 0px var(--border);
+
+  /* ── Tipografia ────────────────────────────────────────── */
+  --font-sans:  'Space Grotesk', sans-serif;
+  --font-mono:  'Space Mono', monospace;
+
+  --text-xs:    0.75rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-3xl:   2rem;
+  --text-4xl:   2.75rem;
+
+  /* ── Espaçamento ───────────────────────────────────────── */
+  --sp-1:  0.25rem;
+  --sp-2:  0.5rem;
+  --sp-3:  0.75rem;
+  --sp-4:  1rem;
+  --sp-6:  1.5rem;
+  --sp-8:  2rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+
+  /* ── Layout ────────────────────────────────────────────── */
+  --nav-w:      240px;
+  --radius:     0px;   /* neobrutalismo = sem border-radius */
+  --border-w:   2px;
+
+  /* ── Transições ────────────────────────────────────────── */
+  --transition: 120ms ease;
+  --max-w: 480px;
+}

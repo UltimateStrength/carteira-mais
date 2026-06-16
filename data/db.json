@@ -1,0 +1,112 @@
+{
+  "perfil": {
+    "nome": "AMGOUS",
+    "cargo": "",
+    "avatar": null
+  },
+  "receitas": [
+    {
+      "id": "bf973293-7e3a-4cf0-bb06-a87902b69df6",
+      "titulo": "pace 2026",
+      "valor": 300,
+      "recorrente": true,
+      "descricao": "",
+      "historico": []
+    },
+    {
+      "id": "0468b1a1-cb7e-4609-92ee-fd3e0022b418",
+      "titulo": "salario",
+      "valor": 1300,
+      "recorrente": true,
+      "descricao": "",
+      "historico": []
+    }
+  ],
+  "categorias_gasto": [
+    {
+      "id": "cat-1",
+      "nome": "Essencial",
+      "cor": "#C8FF00",
+      "tipo": "essencial"
+    },
+    {
+      "id": "cat-2",
+      "nome": "Lazer",
+      "cor": "#00E5FF",
+      "tipo": "lazer"
+    },
+    {
+      "id": "cat-3",
+      "nome": "Futilidade",
+      "cor": "#FF3CAC",
+      "tipo": "futilidade"
+    }
+  ],
+  "gastos": [
+    {
+      "id": "f9284961-7f65-4e1b-af9c-511f316c64c6",
+      "titulo": "mercado",
+      "valor": 10,
+      "categoria_id": "cat-1",
+      "data": "2026-06-11",
+      "descricao": "",
+      "recorrente": false,
+      "lista": []
+    },
+    {
+      "id": "ade6e4a3-73fc-43ef-af8b-904ae44abd53",
+      "titulo": "mercado",
+      "valor": 320,
+      "categoria_id": "cat-1",
+      "data": "2026-06-11",
+      "descricao": "",
+      "recorrente": false,
+      "lista": []
+    },
+    {
+      "id": "fe7c5eb4-f1a1-4827-8cbd-534c74aea759",
+      "titulo": "netflix",
+      "valor": 50,
+      "categoria_id": "cat-2",
+      "data": "2026-06-11",
+      "descricao": "",
+      "recorrente": false,
+      "lista": []
+    },
+    {
+      "id": "a5fc69fc-f3d3-4c8b-87f2-eacaaeeb7c92",
+      "titulo": "steam",
+      "valor": 600,
+      "categoria_id": "cat-3",
+      "data": "2026-06-11",
+      "descricao": "",
+      "recorrente": false,
+      "lista": []
+    }
+  ],
+  "investimentos": [
+    {
+      "id": "4c897b58-1347-44af-b8a2-ab3e2fc6df61",
+      "nome": "tesouro direto",
+      "perfil": "conservador",
+      "aportes": [
+        {
+          "id": "bf6aadf7-82de-429d-8040-5c73398ded73",
+          "valor": 30,
+          "tipo": "entrada",
+          "data": "2026-06-11"
+        }
+      ],
+      "valor_atual": 603
+    }
+  ],
+  "metas": [],
+  "config": {
+    "regra": {
+      "essencial": 50,
+      "lazer": 30,
+      "reserva": 20
+    },
+    "regraAtiva": false
+  }
+}
